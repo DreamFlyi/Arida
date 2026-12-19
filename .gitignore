@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.arida/
+node_modules/
+arida.spec
+/.codegraph/
+/adb-mcp/
+/frida-mcp/
+/examples/mcp.local.json

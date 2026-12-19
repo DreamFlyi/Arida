@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "arida": {
+      "command": "uv",
+      "args": ["run", "--frozen", "--directory", "C:\\path\\to\\Arida", "arida", "--transport", "stdio"],
+      "env": {}
+    }
+  }
+}

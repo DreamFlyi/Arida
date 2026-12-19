@@ -1,0 +1,19 @@
+name: Windows
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: uv sync --frozen --group dev --python 3.12
+      - run: npm ci
+      - run: npm run build
+      - run: uv run ruff check src tests scripts
+      - run: uv run pytest -q

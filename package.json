@@ -1,0 +1,15 @@
+{
+  "name": "arida-agents",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "esbuild agents/bridge.ts --bundle --format=iife --platform=neutral --target=es2020 --outfile=src/arida/agents/bridge.js"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "frida-java-bridge": "^7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
